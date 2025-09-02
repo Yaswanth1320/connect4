@@ -22,7 +22,7 @@ A modern, interactive Connect Four game built with React, Next.js, and TypeScrip
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
+git clone https://github.com/Yaswanth1320/connect4.git
 cd connect4-game
 ```
 
@@ -141,5 +141,8 @@ This project is open source and available under the MIT License.
 
 ## 🎉 Credits
 
-Built with ❤️ using React & Next.js
+Built using React & Next.js  
 Classic board game reimagined for the web
+
+⭐ [Star this project on GitHub](https://github.com/Yaswanth1320/connect4)  
+🔗 [View Repository](https://github.com/Yaswanth1320/connect4)

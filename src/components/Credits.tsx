@@ -9,9 +9,17 @@ export default function Credits() {
             <p>Built with React & Next.js</p>
           </div>
           <div className="flex items-center justify-center space-x-4 text-xs">
-            <span>© 2024 Connect Four Project</span>
+            <span>© 2025 Connect Four Project</span>
             <span>•</span>
-            <span>Made with ❤️</span>
+            <a 
+              href="https://github.com/Yaswanth1320/connect4" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="flex items-center space-x-1 text-blue-600 hover:text-blue-800 transition-colors"
+            >
+              <span>⭐</span>
+              <span>Star on GitHub</span>
+            </a>
           </div>
           <div className="text-xs text-gray-500">
             <p>Classic board game reimagined for the web</p>
