@@ -27,7 +27,7 @@ export default function GameStatus({ currentPlayer, winner, isDraw, onReset }: G
       return (
         <div className="fade-in">
           <span className="text-2xl sm:text-3xl font-bold text-gray-700">
-            It's a Draw!
+            It&apos;s a Draw!
           </span>
         </div>
       );
@@ -40,7 +40,7 @@ export default function GameStatus({ currentPlayer, winner, isDraw, onReset }: G
           ${currentPlayer === 1 ? 'bg-black' : 'bg-white border-2 border-gray-800'}
         `} />
         <span className="text-xl sm:text-2xl font-semibold text-gray-800">
-          {PLAYER_NAMES[currentPlayer]}'s Turn
+          {PLAYER_NAMES[currentPlayer]}&apos;s Turn
         </span>
       </div>
     );

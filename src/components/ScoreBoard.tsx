@@ -1,4 +1,4 @@
-import { Player, PLAYER_NAMES } from '@/types/game';
+import type { } from '@/types/game';
 
 interface ScoreBoardProps {
   blackWins: number;

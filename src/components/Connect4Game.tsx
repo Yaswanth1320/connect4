@@ -279,7 +279,7 @@ export default function Connect4Game() {
               <p className="text-xs text-green-600">
                 {gameState.winner ? `${PLAYER_NAMES[gameState.winner]} wins!` : 'It\'s a draw!'}
               </p>
-              <p className="text-xs text-green-500 mt-1">Press R or click "Play Again" to start a new game.</p>
+              <p className="text-xs text-green-500 mt-1">Press R or click &quot;Play Again&quot; to start a new game.</p>
             </div>
           )}
         </div>
