@@ -1,9 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Connect Four Game 🔴🟡
 
-## Getting Started
+A modern, interactive Connect Four game built with React, Next.js, and TypeScript. Play the classic strategy game with a sleek interface, sound effects, and comprehensive game statistics.
 
-First, run the development server:
+## 🎮 Features
 
+- **Interactive Gameplay**: Click to drop pieces or use keyboard shortcuts (1-7 keys)
+- **Visual Feedback**: Animated piece drops and winning piece highlights
+- **Sound Effects**: Audio feedback for moves, wins, and invalid moves
+- **Score Tracking**: Persistent game statistics stored in localStorage
+- **Responsive Design**: Works seamlessly on desktop and mobile devices
+- **Keyboard Controls**: Full keyboard navigation support
+- **Game Statistics**: Track wins, total games, and current game progress
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js 18+ 
+- npm, yarn, pnpm, or bun
+
+### Installation
+
+1. Clone the repository:
+```bash
+git clone <repository-url>
+cd connect4-game
+```
+
+2. Install dependencies:
+```bash
+npm install
+# or
+yarn install
+# or
+pnpm install
+```
+
+3. Run the development server:
 ```bash
 npm run dev
 # or
@@ -14,23 +46,100 @@ pnpm dev
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+4. Open [http://localhost:3000](http://localhost:3000) in your browser to play!
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🎯 How to Play
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. **Objective**: Get four of your pieces in a row (horizontally, vertically, or diagonally)
+2. **Taking Turns**: Black pieces go first, then alternate with white pieces
+3. **Making Moves**: Click on a column to drop your piece, or use number keys 1-7
+4. **Winning**: The first player to get four pieces in a row wins!
+5. **Draw**: If the board fills up without a winner, it's a draw
 
-## Learn More
+## ⌨️ Keyboard Shortcuts
 
-To learn more about Next.js, take a look at the following resources:
+- **1-7**: Drop piece in corresponding column
+- **R**: Reset current game
+- **?**: Toggle keyboard shortcuts help
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🏗️ Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+src/
+├── app/                 # Next.js app directory
+│   ├── page.tsx        # Main page component
+│   ├── layout.tsx      # App layout
+│   └── globals.css     # Global styles
+├── components/          # React components
+│   ├── Connect4Game.tsx # Main game component
+│   ├── GameBoard.tsx   # Game board grid
+│   ├── Cell.tsx        # Individual cell component
+│   ├── GameStatus.tsx  # Current game status
+│   ├── ScoreBoard.tsx  # Score tracking
+│   └── Credits.tsx     # Credits component
+├── utils/              # Utility functions
+│   ├── gameLogic.ts    # Core game logic
+│   └── sounds.ts       # Sound management
+└── types/              # TypeScript type definitions
+    └── game.ts         # Game state types
+```
 
-## Deploy on Vercel
+## 🛠️ Tech Stack
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **Framework**: Next.js 14 with App Router
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Fonts**: Orbitron (headers) & Share Tech Mono (body)
+- **State Management**: React Hooks
+- **Storage**: localStorage for game statistics
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🎨 Design Features
+
+- Modern, clean interface with subtle animations
+- Responsive grid layout that works on all screen sizes
+- Visual feedback for game states (current player, winner, etc.)
+- Consistent color scheme with accessibility in mind
+- Smooth transitions and hover effects
+
+## 📱 Mobile Support
+
+The game is fully responsive and optimized for mobile devices:
+- Touch-friendly interface
+- Responsive layout that adapts to screen size
+- Mobile-optimized typography and spacing
+
+## 🔧 Development
+
+### Building for Production
+
+```bash
+npm run build
+npm run start
+```
+
+### Linting
+
+```bash
+npm run lint
+```
+
+## 🚀 Deployment
+
+This project can be deployed on any platform that supports Next.js:
+
+- **Vercel** (recommended): Connect your GitHub repository for automatic deployments
+- **Netlify**: Use the Next.js build command
+- **Self-hosted**: Build and serve the static files
+
+## 🤝 Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request.
+
+## 📄 License
+
+This project is open source and available under the MIT License.
+
+## 🎉 Credits
+
+Built with ❤️ using React & Next.js
+Classic board game reimagined for the web
